@@ -1,6 +1,7 @@
 # Contact and profile links shown as icons on the home page (in this order).
 # Plugin docs: https://github.com/george-gca/jekyll-socials
-email: bulduk21@itu.edu.tr # rendered bot-protected because protect_email: true in _config.yml
+# Email is NOT listed here on purpose (it would be published as plain text);
+# it is set as contact_email in _config.yml and shown bot-protected on the home page.
 orcid_id: 0000-0002-7446-9640
 inspirehep_id: 2844627 # INSPIRE author record
 scholar_userid: kQuUXYsAAAAJ

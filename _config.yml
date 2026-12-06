@@ -6,6 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Bilal
 middle_name:
 last_name: Bulduk
+contact_email: bulduk21@itu.edu.tr # shown bot-protected on the home page (see _pages/about.md)
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
@@ -230,10 +231,11 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - LICENSE
-  - lighthouse_results/
   - package.json
   - package-lock.json
-  - _pages/about_einstein.md
+  - lighthouse_results/
+  - requirements.txt
+  - test/
   - purgecss.config.js
   - README.md
   - readme_preview/

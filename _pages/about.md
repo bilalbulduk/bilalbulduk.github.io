@@ -45,5 +45,7 @@ gravity**, connecting entropy, mass densities and horizons to the behaviour of t
 - Energy–momentum squared gravity and $f(T)$ gravity
 - Thermodynamics of gravity and horizons
 
+**Contact:** {% al_email_protect_link site.contact_email %}
+
 More on the [research page]({{ '/research/' | relative_url }}); the full list is on the
 [publications page]({{ '/publications/' | relative_url }}).

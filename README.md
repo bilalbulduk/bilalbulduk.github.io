@@ -14,7 +14,8 @@ yapıldı, GitHub Pages'te yayınlanıyor.
 | Dosya | Ne işe yarar |
 | --- | --- |
 | `_config.yml` | Ad, alan adı (`url`), SEO açıklaması, anahtar kelimeler, özellik ayarları |
-| `_data/socials.yml` | E-posta ve profil bağlantıları (ORCID, INSPIRE, Scholar, Scopus, GitHub, arXiv) |
+| `_data/socials.yml` | Profil bağlantıları (ORCID, INSPIRE, Scholar, Scopus, GitHub, arXiv) |
+| `_config.yml` → `contact_email` | E-posta adresi. Ana sayfada bot korumalı gösterilir; `socials.yml`'ye **ekleme**, oraya yazılırsa düz metin olarak yayınlanır |
 | `_bibliography/papers.bib` | **Tüm yayınlar.** Yayınlar sayfası buradan üretiliyor |
 | `_pages/about.md` | Ana sayfa: biyografi ve araştırma ilgi alanları |
 | `_pages/research.md` | Araştırma sayfası |
@@ -85,6 +86,8 @@ GitHub ayarları: **Settings → Pages → Source:** `Deploy from a branch`, `gh
 `bilalbulduk.com`. **Enforce HTTPS** işaretli olmalı.
 
 ## Bakım notu
+
+- INSPIRE atıf sayıları derleme sırasında alınıyor. Sayılar sadece site yeniden derlendiğinde (her commit'te) güncelleniyor. İstersen Actions → Deploy site → **Run workflow** ile elle de derletebilirsin.
 
 - Bu site al-folio 1.x üzerine kurulu. Derleme `.github/workflows/deploy.yml` ile yapılıyor (Ruby `3.3`).
 - Şablonun demo iş akışları (Lighthouse, CV render, testler vb.) gereksiz hata e-postası üretmesin diye silindi.
