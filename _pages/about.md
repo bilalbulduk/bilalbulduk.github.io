@@ -12,10 +12,8 @@ profile:
   image: prof_pic.jpg
   image_circular: false
   more_info: >
-    <p>Department of Physics Engineering</p>
-    <p>Istanbul Technical University</p>
-    <p>Department of Physics</p>
-    <p>Gebze Technical University</p>
+    <p>Dept. of Physics Engineering<br>Istanbul Technical University</p>
+    <p style="margin-top: 0.75rem">Dept. of Physics<br>Gebze Technical University</p>
 
 selected_papers: true # papers marked selected={true} in _bibliography/papers.bib
 social: true
