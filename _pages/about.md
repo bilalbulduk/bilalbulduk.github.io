@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-description: Bilal Bulduk — theoretical cosmologist working on sign-switching dark energy (ΛsCDM), minimally modified gravity and the thermodynamic foundations of gravity. PhD candidate at Istanbul Technical University.
+description: Bilal Bulduk — theoretical cosmologist working on sign-switching dark energy (ΛsCDM) and modified gravity. PhD candidate at Istanbul Technical University.
 subtitle: >
   PhD candidate, <a href="https://www.itu.edu.tr/en">Istanbul Technical University</a> ·
   Research Assistant, <a href="https://www.gtu.edu.tr/en">Gebze Technical University</a>
@@ -32,8 +32,7 @@ in the Department of Physics at Gebze Technical University.
 My research is about the late universe: what drives the accelerated expansion, and whether the data allow it to change
 over time. Much of my work concerns **dynamical and sign-switching dark energy (ΛsCDM)** and how such behaviour can be
 realised in **modified gravity**: type-II minimally modified gravity (VCDM), cuscuton gravity, energy–momentum squared
-gravity and teleparallel $f(T)$ gravity. More recently I have been working on the **thermodynamic foundations of
-gravity**, connecting entropy, mass densities and horizons to the behaviour of the cosmic vacuum.
+gravity and teleparallel $f(T)$ gravity.
 
 **Research interests**
 
