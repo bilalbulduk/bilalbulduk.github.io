@@ -2,14 +2,21 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Teaching and mentoring by Bilal Bulduk at Gebze Technical University — physics recitations, laboratories, an undergraduate series on gravitation and cosmology, and TÜBİTAK student research.
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 4
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+### Teaching — Gebze Technical University
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+- **Recitations, PHYS 215:** problem sessions for physics undergraduates
+- **Physics Laboratory I:** laboratory sessions
+- **Optics Laboratory:** exam preparation
 
-{% include courses.liquid %}
+### Outreach and mentoring
+
+- **Organizer and lecturer, _From Gravitation to Cosmology_ (GTU, from December 2026):** a weekly evening series open to
+  all undergraduates. It works from lecture notes and textbooks, with explicit derivations and computational exercises in
+  Python and Mathematica.
+- **Advisor, TÜBİTAK 2209-A undergraduate research project (2026):** background cosmology of an alternative
+  energy-exchange closure in two-fluid energy–momentum squared gravity.

@@ -1,9 +1,12 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
+# Colours / links for the short venue labels (abbr) on the publications page.
+"PRD":
+  url: https://journals.aps.org/prd/
   color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+"PoS":
+  url: https://pos.sissa.it/
+  color: "#6f42c1"
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+"MSc":
+  color: "#2c3e50"
