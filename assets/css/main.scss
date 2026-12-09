@@ -279,8 +279,10 @@ ol.numbered > li::before {
   margin-bottom: 0.5rem;
 }
 
-.research-list h3:first-child {
+.research-list > h3:first-of-type {
   margin-top: 0.5rem;
+  padding-top: 0;
+  border-top: none;
 }
 
 .research-list .tag {

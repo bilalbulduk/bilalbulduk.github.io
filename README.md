@@ -23,7 +23,9 @@ yapıldı, GitHub Pages'te yayınlanıyor.
 | `_pages/talks.md` | Konuşmalar tablosu |
 | `_pages/teaching.md` | Öğretim ve mentorluk |
 | `_pages/cv.md` | CV sayfası |
-| `assets/img/prof_pic.jpg` | Profil fotoğrafı |
+| `assets/css/main.scss` | **Sitenin tasarımı.** Üst kısım şablonun dosyası, altındaki "Site design layer" bölümü bize ait: renkler (`--bb-…`), yazı tipleri, numaralı listeler, ikonlar |
+| `assets/img/prof_pic.jpg` | Profil fotoğrafı (4:5 dikey) |
+| `assets/img/teaching/` | Teaching sayfasındaki ders fotoğrafı |
 | `assets/pdf/` | CV ve slaytlar |
 | `CNAME` | Alan adı (`bilalbulduk.com`). Silme |
 
@@ -47,7 +49,7 @@ yapıldı, GitHub Pages'te yayınlanıyor.
 
 ## Fotoğraf ve CV
 
-- **Fotoğraf:** `assets/img/prof_pic.jpg` dosyasını kendi fotoğrafınla değiştir. Dikey kadraj olsun, yaklaşık 4:5 oranında.
+- **Fotoğraf:** `assets/img/prof_pic.jpg` (yaklaşık 4:5 dikey kadraj). Değiştirince tarayıcı eskisini önbellekten gösterebilir; Ctrl+Shift+R ile yenile.
 - **CV:** PDF'i `assets/pdf/cv.pdf` olarak ekle. Sonra:
   - `_pages/cv.md` içindeki indirme butonunun yorum işaretlerini kaldır (`<!--` ve `-->`).
   - `_data/socials.yml` içindeki `cv_pdf` satırının başındaki `#` işaretini sil.
@@ -86,6 +88,8 @@ GitHub ayarları: **Settings → Pages → Source:** `Deploy from a branch`, `gh
 `bilalbulduk.com`. **Enforce HTTPS** işaretli olmalı.
 
 ## Bakım notu
+
+- Renkleri değiştirmek için `assets/css/main.scss` içindeki `--bb-accent` (vurgu rengi), `--bb-paper` (zemin) ve `--bb-ink` (metin) değerlerine bak. Açık ve koyu mod için ayrı ayrı tanımlı.
 
 - INSPIRE atıf sayıları derleme sırasında alınıyor. Sayılar sadece site yeniden derlendiğinde (her commit'te) güncelleniyor. İstersen Actions → Deploy site → **Run workflow** ile elle de derletebilirsin.
 
