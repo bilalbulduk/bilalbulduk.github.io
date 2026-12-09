@@ -148,7 +148,10 @@ body a:hover {
 
 #navbar .nav-link {
   @include label;
-  font-size: 0.74rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  padding-left: 0.55rem !important;
+  padding-right: 0.55rem !important;
   color: var(--global-text-color) !important;
 }
 
@@ -238,10 +241,8 @@ ol.numbered {
 
 ol.numbered > li {
   counter-increment: bb;
-  display: flex;
-  gap: 1.4rem;
-  align-items: baseline;
-  padding: 0.85rem 0;
+  position: relative;
+  padding: 0.85rem 0 0.85rem 3rem;
   border-bottom: 1px solid var(--global-divider-color);
   font-size: 1.12rem;
 }
@@ -249,9 +250,11 @@ ol.numbered > li {
 ol.numbered > li::before {
   content: counter(bb, decimal-leading-zero);
   @include label;
+  position: absolute;
+  left: 0;
+  top: 1.2rem;
   font-size: 0.7rem;
   color: var(--global-theme-color);
-  min-width: 1.6rem;
 }
 
 /* research page: numbered project headings */
@@ -429,6 +432,6 @@ footer.sticky-bottom {
 
   ol.numbered > li {
     font-size: 1.02rem;
-    gap: 1rem;
+    padding-left: 2.4rem;
   }
 }
