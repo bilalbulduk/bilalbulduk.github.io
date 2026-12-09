@@ -370,6 +370,47 @@ ol.numbered > li::before {
   padding: 0.7rem 0.5rem;
 }
 
+/* ---------- contact e-mail rows ---------- */
+.contact-emails {
+  margin: 1.8rem 0 1.4rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.contact-emails .email-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.contact-emails .uni-logo {
+  width: 1.6rem;
+  height: 1.6rem;
+  object-fit: contain;
+  flex: none;
+}
+
+.contact-emails .uni-icon {
+  width: 1.6rem;
+  text-align: center;
+  font-size: 1rem;
+  color: var(--global-theme-color);
+  flex: none;
+}
+
+.contact-emails .email-label {
+  @include label;
+  font-size: 0.66rem;
+  color: var(--global-text-color-light);
+  min-width: 5.6rem;
+}
+
+.contact-emails .email-address {
+  font-size: 1rem;
+  word-break: break-all;
+}
+
 /* ---------- profile links: round icon buttons ---------- */
 .social {
   border-top: 1px solid var(--global-divider-color);
@@ -440,6 +481,10 @@ footer[role="contentinfo"] a {
 @media (max-width: 576px) {
   .post-header .post-title {
     font-size: 2.3rem;
+  }
+
+  .contact-emails .email-label {
+    min-width: 3.4rem;
   }
 
   ol.numbered > li {

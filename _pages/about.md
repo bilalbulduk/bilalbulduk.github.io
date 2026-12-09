@@ -45,7 +45,22 @@ gravity and teleparallel $f(T)$ gravity.
   <li>Thermodynamics of gravity and horizons</li>
 </ol>
 
-**Contact:** {% al_email_protect_link site.contact_email %} · {% al_email_protect_link site.contact_email_gtu %}
+<!-- Contact. To show a university logo instead of the generic icon, add assets/img/logos/itu.png and/or gtu.png
+     (small square images, ~64 px); they are picked up automatically. -->
+{% assign itu_logo = site.static_files | where: "path", "/assets/img/logos/itu.png" | first %}
+{% assign gtu_logo = site.static_files | where: "path", "/assets/img/logos/gtu.png" | first %}
+<div class="contact-emails">
+  <div class="email-row">
+    {% if itu_logo %}<img class="uni-logo" src="{{ '/assets/img/logos/itu.png' | relative_url }}" alt="Istanbul Technical University">{% else %}<i class="fa-solid fa-building-columns uni-icon" aria-hidden="true"></i>{% endif %}
+    <span class="email-label">ITU · main</span>
+    <span class="email-address">{% al_email_protect_link site.contact_email %}</span>
+  </div>
+  <div class="email-row">
+    {% if gtu_logo %}<img class="uni-logo" src="{{ '/assets/img/logos/gtu.png' | relative_url }}" alt="Gebze Technical University">{% else %}<i class="fa-solid fa-building-columns uni-icon" aria-hidden="true"></i>{% endif %}
+    <span class="email-label">GTU</span>
+    <span class="email-address">{% al_email_protect_link site.contact_email_gtu %}</span>
+  </div>
+</div>
 
 More on the [research page]({{ '/research/' | relative_url }}); the full list is on the
 [publications page]({{ '/publications/' | relative_url }}).

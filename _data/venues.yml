@@ -2,6 +2,9 @@
 "PRD":
   url: https://journals.aps.org/prd/
   color: "#00369f"
+"EPJC":
+  url: https://link.springer.com/journal/10052
+  color: "#0b6e4f"
 "PoS":
   url: https://pos.sissa.it/
   color: "#6f42c1"

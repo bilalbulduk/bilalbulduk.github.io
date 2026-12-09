@@ -26,6 +26,7 @@ yapıldı, GitHub Pages'te yayınlanıyor.
 | `assets/css/main.scss` | **Sitenin tasarımı.** Üst kısım şablonun dosyası, altındaki "Site design layer" bölümü bize ait: renkler (`--bb-…`), yazı tipleri, numaralı listeler, ikonlar |
 | `assets/img/prof_pic.jpg` | Profil fotoğrafı (4:5 dikey) |
 | `assets/img/teaching/` | Teaching sayfasındaki ders fotoğrafı |
+| `assets/img/logos/itu.png`, `gtu.png` | (İsteğe bağlı) E-posta satırlarındaki üniversite logoları. Dosya yoksa genel bir üniversite ikonu görünür |
 | `assets/pdf/` | CV ve slaytlar |
 | `CNAME` | Alan adı (`bilalbulduk.com`). Silme |
 
