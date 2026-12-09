@@ -20,3 +20,5 @@ nav_order: 4
   Python and Mathematica.
 - **Advisor, TÜBİTAK 2209-A undergraduate research project (2026):** background cosmology of an alternative
   energy-exchange closure in two-fluid energy–momentum squared gravity.
+
+{% include figure.liquid loading="lazy" path="assets/img/teaching/gravitation-to-cosmology.jpg" class="img-fluid rounded" alt="Bilal Bulduk lecturing on the history of the universe, from inflation to the cosmic web" caption="<em>From Gravitation to Cosmology</em>, Gebze Technical University." %}
