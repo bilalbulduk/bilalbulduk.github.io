@@ -1,0 +1,434 @@
+---
+# Local override of al_folio_core's assets/css/main.scss.
+# The first block is the gem's file, unchanged; the site's own design layer follows it.
+# Custom rules live in this file (not in a _sass partial) so every edit changes the
+# main.css cache-busting digest.
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Site design layer: bilalbulduk.com
+ * Quiet, typographic academic style: paper-toned light mode, deep-navy dark mode,
+ * serif text, one copper accent, small-caps labels, numbered lists with hairlines.
+ ******************************************************************************/
+
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=Inter:wght@500;600&display=swap");
+
+$serif: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+$sans: Inter, "Helvetica Neue", Arial, sans-serif;
+
+/* ---------- colour tokens ---------- */
+:root {
+  --bb-paper: #fbfaf7;
+  --bb-ink: #1f2430;
+  --bb-ink-soft: #5b6170;
+  --bb-accent: #a8492a;
+  --bb-rule: rgba(31, 36, 48, 0.12);
+
+  --global-bg-color: var(--bb-paper);
+  --global-text-color: var(--bb-ink);
+  --global-text-color-light: var(--bb-ink-soft);
+  --global-theme-color: var(--bb-accent);
+  --global-hover-color: var(--bb-accent);
+  --global-hover-text-color: #ffffff;
+  --global-divider-color: var(--bb-rule);
+  --global-card-bg-color: #ffffff;
+  --global-footer-bg-color: #f1eee7;
+  --global-footer-text-color: var(--bb-ink-soft);
+  --global-footer-link-color: var(--bb-ink);
+}
+
+html[data-theme="dark"] {
+  --bb-paper: #121826;
+  --bb-ink: #e8e4da;
+  --bb-ink-soft: #a3a9b6;
+  --bb-accent: #e0875f;
+  --bb-rule: rgba(232, 228, 218, 0.14);
+
+  --global-bg-color: var(--bb-paper);
+  --global-text-color: var(--bb-ink);
+  --global-text-color-light: var(--bb-ink-soft);
+  --global-theme-color: var(--bb-accent);
+  --global-hover-color: var(--bb-accent);
+  --global-hover-text-color: #121826;
+  --global-divider-color: var(--bb-rule);
+  --global-card-bg-color: #182033;
+  --global-footer-bg-color: #0e1320;
+  --global-footer-text-color: var(--bb-ink-soft);
+  --global-footer-link-color: var(--bb-ink);
+}
+
+/* ---------- typography ---------- */
+html body {
+  font-family: $serif;
+  font-size: 1.0625rem;
+  line-height: 1.68;
+  color: var(--global-text-color);
+  background-color: var(--global-bg-color);
+  -webkit-font-smoothing: antialiased;
+}
+
+body h1,
+body h2,
+body h3,
+body h4 {
+  font-family: $serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--global-text-color);
+}
+
+body a {
+  color: var(--global-theme-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+body a:hover {
+  color: var(--global-theme-color);
+  text-decoration: underline;
+}
+
+/* small-caps label used for eyebrows, section titles and navigation */
+@mixin label {
+  font-family: $sans;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  @include label;
+  display: block;
+  color: var(--global-theme-color);
+  margin: 0.9rem 0 0.4rem;
+}
+
+/* ---------- navigation ---------- */
+#navbar {
+  background-color: var(--global-bg-color) !important;
+  border-bottom: 1px solid var(--global-divider-color);
+  box-shadow: none !important;
+}
+
+#navbar .navbar-brand {
+  font-family: $serif;
+  font-size: 1.05rem;
+}
+
+#navbar .nav-link {
+  @include label;
+  font-size: 0.74rem;
+  color: var(--global-text-color) !important;
+}
+
+#navbar .nav-item.active > .nav-link,
+#navbar .nav-link:hover {
+  color: var(--global-theme-color) !important;
+}
+
+/* ---------- page headers ---------- */
+.post-header .post-title {
+  font-family: $serif;
+  font-size: clamp(2.4rem, 5.5vw, 3.6rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.2rem;
+}
+
+.post-header .post-title .font-weight-bold {
+  font-weight: 600;
+}
+
+.post-header .desc {
+  font-family: $serif;
+  font-size: 1.02rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0;
+}
+
+.post-header {
+  border-bottom: 1px solid var(--global-divider-color);
+  padding-bottom: 1.6rem;
+  margin-bottom: 2rem;
+}
+
+/* section headings ("selected publications", "Journal articles", year groups) */
+.post article h2,
+.post h2.bibliography,
+article > h2 {
+  @include label;
+  font-size: 0.78rem;
+  color: var(--global-theme-color);
+  border-top: 1px solid var(--global-divider-color);
+  padding-top: 1.4rem;
+  margin-top: 2.6rem;
+  text-align: left;
+}
+
+.post article h2 a,
+article > h2 a {
+  color: inherit !important;
+  text-decoration: none;
+}
+
+.publications h2.year,
+.publications h2.bibliography {
+  font-family: $sans;
+}
+
+/* ---------- profile block on the home page ---------- */
+.profile img {
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  filter: saturate(0.92);
+}
+
+.profile .more-info {
+  font-family: $sans;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+  margin-top: 0.8rem;
+}
+
+.profile .more-info p {
+  margin: 0;
+}
+
+/* ---------- numbered lists with hairlines ---------- */
+ol.numbered {
+  list-style: none;
+  counter-reset: bb;
+  padding: 0;
+  margin: 1rem 0 1.5rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+ol.numbered > li {
+  counter-increment: bb;
+  display: flex;
+  gap: 1.4rem;
+  align-items: baseline;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+  font-size: 1.12rem;
+}
+
+ol.numbered > li::before {
+  content: counter(bb, decimal-leading-zero);
+  @include label;
+  font-size: 0.7rem;
+  color: var(--global-theme-color);
+  min-width: 1.6rem;
+}
+
+/* research page: numbered project headings */
+.research-list {
+  counter-reset: proj;
+}
+
+.research-list h3 {
+  counter-increment: proj;
+  font-size: 1.55rem;
+  margin-top: 2.8rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.research-list h3::before {
+  content: counter(proj, decimal-leading-zero);
+  @include label;
+  display: block;
+  font-size: 0.72rem;
+  color: var(--global-theme-color);
+  margin-bottom: 0.5rem;
+}
+
+.research-list h3:first-child {
+  margin-top: 0.5rem;
+}
+
+.research-list .tag {
+  @include label;
+  font-size: 0.66rem;
+  color: var(--global-text-color-light);
+  margin-left: 0.4rem;
+  vertical-align: middle;
+}
+
+/* ---------- publications ---------- */
+.publications ol.bibliography li {
+  border-bottom: 1px solid var(--global-divider-color);
+  padding: 1.1rem 0;
+  margin: 0;
+}
+
+.publications ol.bibliography li:last-child {
+  border-bottom: none;
+}
+
+.publications .title {
+  font-family: $serif;
+  font-size: 1.12rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.publications .author,
+.publications .periodical {
+  font-size: 0.98rem;
+  color: var(--global-text-color-light);
+}
+
+.publications .author em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--global-text-color);
+  border-bottom: none;
+}
+
+.publications .links a.btn,
+.publications .links .btn {
+  font-family: $sans;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--global-text-color) !important;
+  border: 1px solid var(--global-divider-color) !important;
+  border-radius: 2px;
+  background: transparent;
+  padding: 0.18rem 0.6rem;
+}
+
+.publications .links a.btn:hover,
+.publications .links .btn:hover {
+  color: var(--global-theme-color) !important;
+  border-color: var(--global-theme-color) !important;
+}
+
+.publications abbr.badge,
+.publications .abbr .badge {
+  font-family: $sans;
+  border-radius: 2px;
+  letter-spacing: 0.06em;
+}
+
+/* ---------- tables (talks) ---------- */
+.post article table {
+  font-size: 0.98rem;
+  width: 100%;
+}
+
+.post article table th {
+  @include label;
+  font-size: 0.68rem;
+  color: var(--global-text-color-light);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.post article table td {
+  border-bottom: 1px solid var(--global-divider-color);
+  vertical-align: top;
+  padding: 0.7rem 0.5rem;
+}
+
+/* ---------- profile links: round icon buttons ---------- */
+.social {
+  border-top: 1px solid var(--global-divider-color);
+  margin-top: 3rem;
+  padding-top: 2rem;
+}
+
+.social .contact-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  font-size: 1.25rem;
+}
+
+.social .contact-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 50%;
+  border: 1px solid var(--global-divider-color);
+  color: var(--global-text-color) !important;
+  text-decoration: none;
+  transition:
+    color 0.15s,
+    border-color 0.15s,
+    background-color 0.15s;
+}
+
+.social .contact-icons a:hover {
+  color: var(--global-hover-text-color) !important;
+  background-color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+}
+
+.social .contact-icons a i {
+  margin: 0;
+}
+
+.social .contact-note {
+  font-family: $sans;
+  font-size: 0.8rem;
+  color: var(--global-text-color-light);
+  margin-top: 1rem;
+}
+
+/* ---------- footer ---------- */
+footer.fixed-bottom,
+footer.sticky-bottom {
+  font-family: $sans;
+  font-size: 0.72rem;
+  border-top: 1px solid var(--global-divider-color);
+}
+
+/* ---------- small screens ---------- */
+@media (max-width: 576px) {
+  .post-header .post-title {
+    font-size: 2.3rem;
+  }
+
+  ol.numbered > li {
+    font-size: 1.02rem;
+    gap: 1rem;
+  }
+}

@@ -9,7 +9,9 @@ nav_order: 1
 
 <!-- Figures: see README.md, section "Araştırma şekilleri". -->
 
-### 1. ΛsCDM in type-II minimally modified gravity (VCDM) — PhD thesis
+<div class="research-list" markdown="1">
+
+### ΛsCDM in type-II minimally modified gravity (VCDM) <span class="tag">PhD thesis</span>
 
 The ΛsCDM scenario replaces the cosmological constant of ΛCDM by one that switches sign in the late universe, from a
 negative (anti-de Sitter-like) to a positive (de Sitter-like) value at a redshift of about two. This single change has
@@ -24,7 +26,7 @@ sign-changing dark energy in teleparallel $f(T)$ gravity and a geometric route t
 {% include figure.liquid loading="eager" path="assets/img/research/lscdm-vcdm.png" class="img-fluid rounded z-depth-1" zoomable=true caption="" %}
 {% endcomment %}
 
-### 2. Energy–momentum squared gravity: two-fluid cosmology and closures
+### Energy–momentum squared gravity: two-fluid cosmology and closures
 
 Energy–momentum squared gravity (EMSG) adds to the Einstein–Hilbert action a function of $T_{\mu\nu}T^{\mu\nu}$, so that
 matter couples to gravity non-linearly. In general the individual matter components are then not separately conserved,
@@ -35,3 +37,5 @@ currents and leads to a singular conservation closure.
 {% comment %}
 {% include figure.liquid loading="eager" path="assets/img/research/emsg-two-fluid.png" class="img-fluid rounded z-depth-1" zoomable=true caption="" %}
 {% endcomment %}
+
+</div>
