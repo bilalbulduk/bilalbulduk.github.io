@@ -45,7 +45,7 @@ gravity and teleparallel $f(T)$ gravity.
   <li>Thermodynamics of gravity and horizons</li>
 </ol>
 
-**Contact:** {% al_email_protect_link site.contact_email %}
+**Contact:** {% al_email_protect_link site.contact_email %} · {% al_email_protect_link site.contact_email_gtu %}
 
 More on the [research page]({{ '/research/' | relative_url }}); the full list is on the
 [publications page]({{ '/publications/' | relative_url }}).

@@ -7,6 +7,7 @@ first_name: Bilal
 middle_name:
 last_name: Bulduk
 contact_email: bulduk21@itu.edu.tr # shown bot-protected on the home page (see _pages/about.md)
+contact_email_gtu: bilalbulduk@gtu.edu.tr # second address, also bot-protected
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"

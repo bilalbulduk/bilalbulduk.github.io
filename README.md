@@ -15,7 +15,7 @@ yapıldı, GitHub Pages'te yayınlanıyor.
 | --- | --- |
 | `_config.yml` | Ad, alan adı (`url`), SEO açıklaması, anahtar kelimeler, özellik ayarları |
 | `_data/socials.yml` | Profil bağlantıları (ORCID, INSPIRE, Scholar, Scopus, GitHub, arXiv) |
-| `_config.yml` → `contact_email` | E-posta adresi. Ana sayfada bot korumalı gösterilir; `socials.yml`'ye **ekleme**, oraya yazılırsa düz metin olarak yayınlanır |
+| `_config.yml` → `contact_email`, `contact_email_gtu` | E-posta adresleri (İTÜ ve GTÜ). Ana sayfada bot korumalı gösterilir; `socials.yml`'ye **ekleme**, oraya yazılırsa düz metin olarak yayınlanır |
 | `_bibliography/papers.bib` | **Tüm yayınlar.** Yayınlar sayfası buradan üretiliyor |
 | `_pages/about.md` | Ana sayfa: biyografi ve araştırma ilgi alanları |
 | `_pages/research.md` | Araştırma sayfası |
