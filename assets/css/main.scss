@@ -419,11 +419,21 @@ ol.numbered > li::before {
 }
 
 /* ---------- footer ---------- */
-footer.fixed-bottom,
-footer.sticky-bottom {
+body > footer,
+footer[role="contentinfo"] {
   font-family: $sans;
   font-size: 0.72rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--global-text-color-light);
   border-top: 1px solid var(--global-divider-color);
+  padding: 1.4rem 0 1.6rem;
+  margin-top: 3rem;
+}
+
+footer[role="contentinfo"] a {
+  color: var(--global-text-color-light);
+  text-decoration: underline;
 }
 
 /* ---------- small screens ---------- */
